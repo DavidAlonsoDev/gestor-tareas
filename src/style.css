@@ -11,3 +11,25 @@
     text-decoration: line-through;
     opacity: 0.6;
 }
+
+.aprobado {
+    color: #166534;
+    font-weight: 600;
+}
+
+.suspenso {
+    color: #991b1b;
+}
+
+#tabla-notas {
+    border-collapse: collapse;
+    margin: 0.75rem 0;
+    min-width: 240px;
+}
+
+#tabla-notas th,
+#tabla-notas td {
+    border: 1px solid #d1d5db;
+    padding: 0.4rem 0.75rem;
+    text-align: left;
+}
