@@ -18,3 +18,10 @@ li.completada span {
     text-decoration: line-through;
     opacity: 0.6;
 }
+
+#error-form {
+    color: #c0392b;
+    font-size: 0.85rem;
+    margin-top: 0.25rem;
+    min-height: 1.2em;
+}
